@@ -1,0 +1,12 @@
+{
+  "keys": [
+    {
+      "kty": "RSA",
+      "use": "sig",
+      "alg": "RS384",
+      "kid": "epic-key-1",
+      "n": "0mqeKavgOSA7dFVxD4Fi03CtkScC26UZ0PLC0pfyQCMgtKJmTwJ_albdlQ53tfsJGDO6Bhv2C1veg89xvoPDEiczacwheOf3Gv4x5O5Hhb3smW0XS3WyJbLWMgNtOtNr6QfQTkCUkrLAWahUzi8uAYRxoDDGCycMIpfAbI9rM2FG5ENfadtjZSd8IWe_cgPf9uKlkaVaW8Ks8Aef_KWPlRRZvCwkCOugCMSw1jb4fkRLTdZJ30k00vwF2a0tYYYAuEJ_9IpSsd2zV0AloU-dcvK44b5lreiqT0AawxdoXdgqp09q_1Sgdllq87YG-bChTIBp4NiE3vnEaJZafEN0hQ",
+      "e": "AQAB"
+    }
+  ]
+}
